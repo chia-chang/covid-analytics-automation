@@ -43,7 +43,7 @@ Python-based analytics system that addresses the entire workflow:
   - Visualizations for executive audiences
 
 ## Impact
-- **80% reduction of reporting time**: From 2~3 hours to 10 minutes
+- **80% reduction of reporting time**: From 3~4 hours to 15 minutes
 - **Metrics consistency**: Eliminated discrepancies between teams
 - **Same-day insights**: Enables real-time decision-making with current data
 - **Scalable Solutions**: Handles increasing data volumes without additional changes
