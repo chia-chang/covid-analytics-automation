@@ -2,7 +2,7 @@
 Recreating the analytics system I built at IBM that cut COVID-19 reporting time by 90% (3–4 hours → 15 minutes) — while ensuring the right metrics reached the right decision-makers, every day.
 Note: This is a recreation of my work at IBM using synthetically generated data. No proprietary IBM information included.
 
-→ Full write-up on my portfolio: [chia-chang.github.io](https://chia-chang.github.io/#/covid)
+→ Full write-up on my [portfolio](https://chia-chang.github.io/#/covid)
 
 ## Overview
 During my time at IBM, I built an end-to-end analytics system that automated COVID-19 data reporting, from data cleaning and integration to metric calculation and report generation serving **100K+** daily users across **50+** public health organizations.
