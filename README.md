@@ -1,5 +1,5 @@
 # COVID Analytics Automation
-Recreating the analytics system I built at IBM that cut COVID-19 reporting time by 80% (3–4 hours → 15 minutes) — while ensuring the right metrics reached the right decision-makers, every day.
+Recreating the analytics system I built at IBM that cut COVID-19 reporting time by 90% (3–4 hours → 15 minutes) — while ensuring the right metrics reached the right decision-makers, every day.
 Note: This is a recreation of my work at IBM using synthetically generated data. No proprietary IBM information included.
 
 ## Overview
@@ -43,7 +43,7 @@ Python-based analytics system that addresses the entire workflow:
   - Visualizations for executive audiences
 
 ## Impact
-- **80% reduction of reporting time**: From 3~4 hours to 15 minutes
+- **90%+ reduction of reporting time**: From 3~4 hours to 15 minutes
 - **Metrics consistency**: Eliminated discrepancies between teams
 - **Same-day insights**: Enables real-time decision-making with current data
 - **Scalable Solutions**: Handles increasing data volumes without additional changes
@@ -119,7 +119,7 @@ These two main notebooks cover a different stage of the analysis pipeline.
 - OpenPyXL / XlsxWriter for Excel report automation
 
 
-👉 **[See this project in a product perspective](https://github.com/chia-chang/pm-portfolio/blob/main/covid-automation-product.md)** 
+👉 **[See this project in a product perspective](https://github.com/chia-chang/product-case-studies/blob/main/covid-automation-product.md)** 
 
 
 made with ✨ + 🌿 + 💛 by Chia Chang
